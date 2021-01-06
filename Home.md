@@ -1,0 +1,1 @@
+Welcome to the JAVA-APP-DEVELOPMENT-BACKEND-COURSE wiki!
